@@ -1,0 +1,7 @@
+{
+  "name": "BloomAura – Flowers & Plants Store",
+  "description": "A premium, nature-inspired e-commerce platform for high-quality flowers, indoor plants, and botanical gifts, featuring elegant animations and a seamless shopping experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
